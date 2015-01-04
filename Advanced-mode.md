@@ -1,4 +1,3 @@
-# Advanced mode
 In advanced mode, Datasource will optimize your queries even more by `SELECT`-ing only the database fields that are necessary (instead of `table.*`).
 
 You can turn advanced mode on by turning off simple mode in the initializer:
