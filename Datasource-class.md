@@ -19,3 +19,7 @@ class User < ActiveRecord::Base
   end
 end
 ```
+You could also have multiple datasources for the same model, and specify which one to use with the scope:
+```ruby
+render json: User.with_datasource(UserDatasource)
+```
