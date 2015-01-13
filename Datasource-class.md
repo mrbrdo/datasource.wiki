@@ -16,7 +16,7 @@ Or you can specify it explicitly:
 
 ```ruby
 class User < ActiveRecord::Base
-  def default_datasource
+  def self.default_datasource
     UserDatasource
   end
 end
